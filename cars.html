@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Cars | CarRental</title>
+    <link rel="stylesheet" href="styles.css" type="text/css">
+    <link rel="stylesheet" href="car.css" type="text/css">
+</head>
+<body class="cars-page">
+    <header class="navbar">
+        <nav class="nav-container" aria-label="Main navigation">
+            <a class="brand" href="index.html">Car<span>Rental</span></a>
+
+            <button class="menu-toggle" type="button" aria-controls="navLinks" aria-expanded="false" aria-label="Open navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a class="active" href="cars.html" aria-current="page">Cars</a>
+                <a href="blog.html">Blog</a>
+                <a href="about.html">About</a>
+                <a href="reviews.html">Reviews</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="fleet-hero" aria-labelledby="fleet-title">
+            <div class="fleet-hero-content">
+                <p class="fleet-eyebrow">Explore our fleet</p>
+                <h1 id="fleet-title">Find the right car for your journey</h1>
+                <p>Browse our available cars and choose a ride that suits your plans.</p>
+            </div>
+        </section>
+
+        <section class="cars-section" id="cars" aria-labelledby="cars-title">
+            <div class="cars-container">
+                <div class="cars-heading">
+                    <p class="about-eyebrow">Our cars</p>
+                    <h2 id="cars-title">Choose your ride</h2>
+                    <p>Compare the options and find a comfortable fit for your next trip.</p>
+                </div>
+
+                <p class="listing-disclaimer">
+                    Browse the fleet by category. Prices and ratings are sample listings; safety equipment varies by
+                    model and trim. Confirm vehicle details and rates with the rental team before booking.
+                </p>
+
+                <nav class="fleet-category-nav" aria-label="Browse car categories">
+                    <a href="#hatchbacks">Hatchbacks</a>
+                    <a href="#mpvs">MPVs</a>
+                    <a href="#suvs">SUVs</a>
+                    <a href="#premium">Premium</a>
+                    <a href="#luxury">Luxury</a>
+                </nav>
+
+                <section class="fleet-category" id="hatchbacks" aria-labelledby="hatchback-title">
+                    <h3 id="hatchback-title">Hatchbacks <span>4 cars</span></h3>
+                    <div class="car-grid">
+                        <article class="car-card">
+                            <img src="car1.jpg" alt="Dark blue compact hatchback" loading="lazy">
+                            <div class="car-card-content">
+                                <div class="car-title-row">
+                                    <h4>Blue City Hatchback</h4>
+                                    <span class="car-rating" aria-label="Sample rating: 4.8 out of 5 stars"><span aria-hidden="true">★★★★★</span> 4.8</span>
+                                </div>
+                                <p class="car-safety"><strong>Safety:</strong> Confirm equipment for the selected trim.</p>
+                                <p class="car-price"><strong>₹12</strong> <span>per km</span></p>
+                            </div>
+                        </article>
+                        <article class="car-card">
+                            <img src="car2.jpg" alt="Blue sporty compact hatchback" loading="lazy">
+                            <div class="car-card-content">
+                                <div class="car-title-row">
+                                    <h4>Sport Compact</h4>
+                                    <span class="car-rating" aria-label="Sample rating: 4.7 out of 5 stars"><span aria-hidden="true">★★★★★</span> 4.7</span>
+                                </div>
+                                <p class="car-safety"><strong>Safety:</strong> Confirm equipment for the selected trim.</p>
+                                <p class="car-price"><strong>₹15</strong> <span>per km</span></p>
+                            </div>
+                        </article>
+                        <article class="car-card">
+                            <img src="car3.jpg" alt="Grey Hyundai i20 hatchback" loading="lazy">
+                            <div class="car-card-content">
+                                <div class="car-title-row">
+                                    <h4>Hyundai i20</h4>
+                                    <span class="car-rating" aria-label="Sample rating: 4.6 out of 5 stars"><span aria-hidden="true">★★★★★</span> 4.6</span>
+                                </div>
+                                <p class="car-safety"><strong>Safety:</strong> Confirm equipment for the selected trim.</p>
+                                <p class="car-price"><strong>₹13</strong> <span>per km</span></p>
+                            </div>
+                        </article>
+                        <article class="car-card">
+                            <img src="car4.jpg" alt="White compact hatchback by the coast" loading="lazy">
+                            <div class="car-card-content">
+                                <div class="car-title-row">
+                                    <h4>Coastal Compact</h4>
+                                    <span class="car-rating" aria-label="Sample rating: 4.9 out of 5 stars"><span aria-hidden="true">★★★★★</span> 4.9</span>
+                                </div>
+                                <p class="car-safety"><strong>Safety:</strong> Confirm equipment for the selected trim.</p>
+                                <p class="car-price"><strong>₹14</strong> <span>per km</span></p>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+
+                <section class="fleet-category" id="mpvs" aria-labelledby="mpv-title">
+                    <h3 id="mpv-title">MPVs <span>2 cars</span></h3>
+                    <div class="car-grid">
+                        <article class="car-card">
+                            <img src="car5.jpg" alt="White Toyota people carrier" loading="lazy">
+                            <div class="car-card-content">
+                                <div class="car-title-row">
+                                    <h4>Toyota Innova</h4>
+                                    <span class="car-rating" aria-label="Sample rating: 4.8 out of 5 stars"><span aria-hidden="true">★★★★★</span> 4.8</span>
+                                </div>
+                                <p class="car-safety"><strong>Safety:</strong> Confirm equipment for the selected trim.</p>
+                                <p class="car-price"><strong>₹18</strong> <span>per km</span></p>
+                            </div>
+                        </article>
+                        <article class="car-card">
+                            <img src="car16.jpg" alt="White Mitsubishi Xpander MPV" loading="lazy">
+                            <div class="car-card-content">
+                                <div class="car-title-row">
+                                    <h4>Mitsubishi Xpander</h4>
+                                    <span class="car-rating" aria-label="Sample rating: 4.7 out of 5 stars"><span aria-hidden="true">★★★★★</span> 4.7</span>
+                                </div>
+                                <p class="car-safety"><strong>Safety:</strong> Confirm equipment for the selected trim.</p>
+                                <p class="car-price"><strong>₹16</strong> <span>per km</span></p>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+
+                <section class="fleet-category" id="suvs" aria-labelledby="suv-title">
+                    <h3 id="suv-title">SUVs <span>5 cars</span></h3>
+                    <div class="car-grid">
+                        <article class="car-card">
+                            <img src="car6.jpg" alt="White Kia compact SUV" loading="lazy">
+                            <div class="car-card-content">
+                                <div class="car-title-row">
+                                    <h4>Kia Compact SUV</h4>
+                                    <span class="car-rating" aria-label="Sample rating: 4.7 out of 5 stars"><span aria-hidden="true">★★★★★</span> 4.7</span>
+                                </div>
+                                <p class="car-safety"><strong>Safety:</strong> Confirm equipment for the selected trim.</p>
+                                <p class="car-price"><strong>₹20</strong> <span>per km</span></p>
+                            </div>
+                        </article>
+                        <article class="car-card">
+                            <img src="car7.jpg" alt="White Kia Sorento SUV" loading="lazy">
+                            <div class="car-card-content">
+                                <div class="car-title-row">
+                                    <h4>Kia Sorento</h4>
+                                    <span class="car-rating" aria-label="Sample rating: 4.8 out of 5 stars"><span aria-hidden="true">★★★★★</span> 4.8</span>
+                                </div>
+                                <p class="car-safety"><strong>Safety:</strong> Confirm equipment for the selected trim.</p>
+                                <p class="car-price"><strong>₹24</strong> <span>per km</span></p>
+                            </div>
+                        </article>
+                        <article class="car-card">
+                            <img src="car8.jpg" alt="White Toyota 4Runner SUV" loading="lazy">
+                            <div class="car-card-content">
+                                <div class="car-title-row">
+                                    <h4>Toyota 4Runner</h4>
+                                    <span class="car-rating" aria-label="Sample rating: 4.7 out of 5 stars"><span aria-hidden="true">★★★★★</span> 4.7</span>
+                                </div>
+                                <p class="car-safety"><strong>Safety:</strong> Confirm equipment for the selected trim.</p>
+                                <p class="car-price"><strong>₹22</strong> <span>per km</span></p>
+                            </div>
+                        </article>
+                        <article class="car-card">
+                            <img src="car10.jpg" alt="White full-size SUV" loading="lazy">
+                            <div class="car-card-content">
+                                <div class="car-title-row">
+                                    <h4>Full-Size Adventure SUV</h4>
+                                    <span class="car-rating" aria-label="Sample rating: 4.8 out of 5 stars"><span aria-hidden="true">★★★★★</span> 4.8</span>
+                                </div>
+                                <p class="car-safety"><strong>Safety:</strong> Confirm equipment for the selected trim.</p>
+                                <p class="car-price"><strong>₹26</strong> <span>per km</span></p>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+
+                <section class="fleet-category" id="premium" aria-labelledby="premium-title">
+                    <h3 id="premium-title">Premium <span>2 cars</span></h3>
+                    <div class="car-grid">
+                        <article class="car-card">
+                            <img src="car11.jpg" alt="Grey BMW premium sedan" loading="lazy">
+                            <div class="car-card-content">
+                                <div class="car-title-row">
+                                    <h4>BMW 3 Series</h4>
+                                    <span class="car-rating" aria-label="Sample rating: 4.8 out of 5 stars"><span aria-hidden="true">★★★★★</span> 4.8</span>
+                                </div>
+                                <p class="car-safety"><strong>Safety:</strong> Confirm equipment for the selected trim.</p>
+                                <p class="car-price"><strong>₹30</strong> <span>per km</span></p>
+                            </div>
+                        </article>
+                        <article class="car-card">
+                            <img src="car13.jpg" alt="White BMW electric SUV" loading="lazy">
+                            <div class="car-card-content">
+                                <div class="car-title-row">
+                                    <h4>BMW Electric SUV</h4>
+                                    <span class="car-rating" aria-label="Sample rating: 4.7 out of 5 stars"><span aria-hidden="true">★★★★★</span> 4.7</span>
+                                </div>
+                                <p class="car-safety"><strong>Safety:</strong> Confirm equipment for the selected trim.</p>
+                                <p class="car-price"><strong>₹35</strong> <span>per km</span></p>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+
+                <section class="fleet-category" id="luxury" aria-labelledby="luxury-title">
+                    <h3 id="luxury-title">Luxury <span>3 cars</span></h3>
+                    <div class="car-grid">
+                        <article class="car-card">
+                            <img src="car12.jpg" alt="White Mercedes-Benz luxury sedan" loading="lazy">
+                            <div class="car-card-content">
+                                <div class="car-title-row">
+                                    <h4>Mercedes-Benz Sedan</h4>
+                                    <span class="car-rating" aria-label="Sample rating: 4.9 out of 5 stars"><span aria-hidden="true">★★★★★</span> 4.9</span>
+                                </div>
+                                <p class="car-safety"><strong>Safety:</strong> Confirm equipment for the selected trim.</p>
+                                <p class="car-price"><strong>₹32</strong> <span>per km</span></p>
+                            </div>
+                        </article>
+                        <article class="car-card">
+                            <img src="car14.jpg" alt="White Audi luxury sedan" loading="lazy">
+                            <div class="car-card-content">
+                                <div class="car-title-row">
+                                    <h4>Audi Luxury Sedan</h4>
+                                    <span class="car-rating" aria-label="Sample rating: 4.8 out of 5 stars"><span aria-hidden="true">★★★★★</span> 4.8</span>
+                                </div>
+                                <p class="car-safety"><strong>Safety:</strong> Confirm equipment for the selected trim.</p>
+                                <p class="car-price"><strong>₹36</strong> <span>per km</span></p>
+                            </div>
+                        </article>
+                        <article class="car-card">
+                            <img src="car15.jpg" alt="White Audi luxury wagon" loading="lazy">
+                            <div class="car-card-content">
+                                <div class="car-title-row">
+                                    <h4>Audi Avant</h4>
+                                    <span class="car-rating" aria-label="Sample rating: 4.9 out of 5 stars"><span aria-hidden="true">★★★★★</span> 4.9</span>
+                                </div>
+                                <p class="car-safety"><strong>Safety:</strong> Confirm equipment for the selected trim.</p>
+                                <p class="car-price"><strong>₹38</strong> <span>per km</span></p>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+            </div>
+        </section>
+
+        <section class="category-guide" aria-labelledby="category-guide-title">
+            <div class="fleet-info-container">
+                <p class="about-eyebrow">Quick guide</p>
+                <h2 id="category-guide-title">What do the car categories mean?</h2>
+                <div class="category-guide-grid">
+                    <article>
+                        <h3>Hatchback</h3>
+                        <p>A compact car that’s easy to park and convenient for everyday city trips.</p>
+                    </article>
+                    <article>
+                        <h3>MPV</h3>
+                        <p>A people-focused vehicle with a roomy cabin, suited to families and group travel.</p>
+                    </article>
+                    <article>
+                        <h3>SUV</h3>
+                        <p>A taller vehicle with a more spacious feel and room for passengers and luggage.</p>
+                    </article>
+                    <article>
+                        <h3>Premium</h3>
+                        <p>A higher-spec choice for added comfort and a more refined drive.</p>
+                    </article>
+                    <article>
+                        <h3>Luxury</h3>
+                        <p>A top-end option focused on refinement, comfort, and distinctive styling.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="rental-rules" aria-labelledby="rental-rules-title">
+            <div class="fleet-info-container rules-container">
+                <p class="about-eyebrow">Before you book</p>
+                <h2 id="rental-rules-title">Rental rules &amp; conditions</h2>
+                <p class="rules-note">These are general guidelines only. Your confirmed rental agreement and local requirements take priority.</p>
+                <ul>
+                    <li>Bring a valid driving licence and identification. Driver eligibility requirements depend on local rules and the selected vehicle.</li>
+                    <li>Bookings depend on vehicle availability and are confirmed by the rental team.</li>
+                    <li>Displayed per-kilometre prices and ratings are samples. Confirm the final rate, minimum distance, taxes, deposit, and insurance before booking.</li>
+                    <li>Return the vehicle at the agreed time and with the agreed fuel level. Extra-distance, late-return, fuel, cleaning, or damage charges depend on your rental agreement.</li>
+                    <li>Safety equipment varies by model and trim. Confirm the exact vehicle and features with the team before pickup.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+        <div class="footer-content">
+            <div class="footer-intro">
+                <a class="brand footer-brand" href="index.html">Car<span>Rental</span></a>
+                <h2>Need a hand with your trip?</h2>
+                <p>Send us a question about our cars, bookings, or showroom. We’re happy to help.</p>
+                <p class="form-note">Submitting opens WhatsApp with your message ready. Tap Send there to deliver it.</p>
+            </div>
+
+            <form class="help-form" id="helpForm" data-whatsapp="CarRental message">
+                <div class="help-form-row">
+                    <div class="help-field">
+                        <label for="help-name">Your name</label>
+                        <input type="text" id="help-name" name="name" autocomplete="name" required>
+                    </div>
+                    <div class="help-field">
+                        <label for="help-email">Email address</label>
+                        <input type="email" id="help-email" name="email" autocomplete="email" required>
+                    </div>
+                </div>
+                <div class="help-field">
+                    <label for="help-message">How can we help?</label>
+                    <textarea id="help-message" name="message" rows="3" required></textarea>
+                </div>
+                <button class="help-submit" type="submit">Send a message</button>
+                <p class="help-status" id="helpStatus" role="status" aria-live="polite"></p>
+            </form>
+        </div>
+        <div class="footer-bottom">
+            <p>CarRental · Here to help with your next journey.</p>
+        </div>
+    </footer>
+
+    <script src="whatsapp.js"></script>
+    <script>
+        const menuToggle = document.querySelector(".menu-toggle");
+        const navLinks = document.querySelector(".nav-links");
+
+        menuToggle.addEventListener("click", function () {
+            const isOpen = navLinks.classList.toggle("open");
+            menuToggle.setAttribute("aria-expanded", isOpen);
+            menuToggle.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
+        });
+
+        navLinks.addEventListener("click", function (event) {
+            if (event.target.matches("a")) {
+                navLinks.classList.remove("open");
+                menuToggle.setAttribute("aria-expanded", "false");
+                menuToggle.setAttribute("aria-label", "Open navigation menu");
+            }
+        });
+
+    </script>
+</body>
+</html>

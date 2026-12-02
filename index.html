@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>carrental</title>
+    <link rel="stylesheet" href="styles.css" type="text/css">
+</head>
+<body>
+    <header class="navbar">
+        <nav class="nav-container" aria-label="Main navigation">
+            <a class="brand" href="index.html">Car<span>Rental</span></a>
+
+            <button class="menu-toggle" type="button" aria-controls="navLinks" aria-expanded="false" aria-label="Open navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-links" id="navLinks">
+                <a class="active" href="index.html">Home</a>
+                <a href="cars.html">Cars</a>
+                <a href="blog.html">Blog</a>
+                <a href="about.html">About</a>
+                <a href="reviews.html">Reviews</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="booking-hero">
+            <div class="booking-content">
+                <p class="hero-eyebrow">Make the road yours</p>
+                <h1>Find your next ride</h1>
+                <p class="hero-description">Choose your pickup and return times to plan your trip.</p>
+
+                <form class="booking-form" data-whatsapp="Car rental booking request">
+                    <div class="booking-field">
+                        <label for="pickup-date">Pickup date</label>
+                        <input type="date" id="pickup-date" name="pickup-date" required>
+                    </div>
+                    <div class="booking-field">
+                        <label for="pickup-time">Pickup time</label>
+                        <input type="time" id="pickup-time" name="pickup-time" required>
+                    </div>
+                    <div class="booking-field">
+                        <label for="return-date">Return date</label>
+                        <input type="date" id="return-date" name="return-date" required>
+                    </div>
+                    <div class="booking-field">
+                        <label for="return-time">Return time</label>
+                        <input type="time" id="return-time" name="return-time" required>
+                    </div>
+                    <button class="help-submit" type="submit">Request this booking</button>
+                    <p class="help-status" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
+        <section class="cars-section" id="cars" aria-labelledby="cars-title">
+            <div class="cars-container">
+                <div class="cars-heading">
+                    <p class="about-eyebrow">Explore our cars</p>
+                    <h2 id="cars-title">Choose a car for your journey</h2>
+                    <p>Compare a few popular options from our sample fleet.</p>
+                </div>
+
+                <p class="listing-disclaimer">
+                    Sample listings: prices, ratings, and safety equipment are for demonstration. Confirm the actual
+                    vehicle, trim, features, and rate with the rental team before booking.
+                </p>
+
+                <div class="car-grid" id="reviews">
+                    <article class="car-card">
+                        <img src="car1.jpg" alt="Dark blue compact hatchback" loading="lazy">
+                        <div class="car-card-content">
+                            <div class="car-title-row">
+                                <h3>Blue City Hatchback</h3>
+                                <span class="car-rating" aria-label="Sample rating: 4.8 out of 5 stars">
+                                    <span aria-hidden="true">★★★★★</span> 4.8
+                                </span>
+                            </div>
+                            <p class="car-safety"><strong>Safety:</strong> Airbags, ABS and stability assistance (confirm trim).</p>
+                            <p class="car-price"><strong>₹12</strong> <span>per km</span></p>
+                        </div>
+                    </article>
+
+                    <article class="car-card">
+                        <img src="car2.jpg" alt="Blue sporty compact hatchback" loading="lazy">
+                        <div class="car-card-content">
+                            <div class="car-title-row">
+                                <h3>Sport Compact</h3>
+                                <span class="car-rating" aria-label="Sample rating: 4.7 out of 5 stars">
+                                    <span aria-hidden="true">★★★★★</span> 4.7
+                                </span>
+                            </div>
+                            <p class="car-safety"><strong>Safety:</strong> Airbags, ABS and electronic stability control (confirm trim).</p>
+                            <p class="car-price"><strong>₹15</strong> <span>per km</span></p>
+                        </div>
+                    </article>
+
+                    <article class="car-card">
+                        <img src="car3.jpg" alt="Grey Hyundai i20 hatchback" loading="lazy">
+                        <div class="car-card-content">
+                            <div class="car-title-row">
+                                <h3>Hyundai i20</h3>
+                                <span class="car-rating" aria-label="Sample rating: 4.6 out of 5 stars">
+                                    <span aria-hidden="true">★★★★★</span> 4.6
+                                </span>
+                            </div>
+                            <p class="car-safety"><strong>Safety:</strong> Airbags, ABS and rear parking assistance (confirm trim).</p>
+                            <p class="car-price"><strong>₹13</strong> <span>per km</span></p>
+                        </div>
+                    </article>
+
+                    <article class="car-card">
+                        <img src="car4.jpg" alt="White compact hatchback by the coast" loading="lazy">
+                        <div class="car-card-content">
+                            <div class="car-title-row">
+                                <h3>Coastal Compact</h3>
+                                <span class="car-rating" aria-label="Sample rating: 4.9 out of 5 stars">
+                                    <span aria-hidden="true">★★★★★</span> 4.9
+                                </span>
+                            </div>
+                            <p class="car-safety"><strong>Safety:</strong> Airbags, ABS and stability assistance (confirm trim).</p>
+                            <p class="car-price"><strong>₹14</strong> <span>per km</span></p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="blog-section" id="blog" aria-labelledby="blog-title">
+            <div class="blog-container">
+                <div class="blog-heading">
+                    <p class="about-eyebrow">From the showroom</p>
+                    <h2 id="blog-title">Cars, journeys, and a little advice</h2>
+                    <p>Quick reads to help make your next drive easier.</p>
+                </div>
+
+                <div class="blog-grid">
+                    <article class="blog-card">
+                        <p class="blog-category">Choosing a car</p>
+                        <h3>Find the right car for your trip</h3>
+                        <p>
+                            Think about passenger space, luggage, and where you’ll be driving. A compact car is handy
+                            around town, while extra room can make longer trips more comfortable. Compare options and
+                            check the vehicle details before you book.
+                        </p>
+                    </article>
+
+                    <article class="blog-card">
+                        <p class="blog-category">Visit our showroom</p>
+                        <h3>A friendly start to your journey</h3>
+                        <p>
+                            Stop by our showroom to explore the available cars and ask questions. Our team can walk
+                            you through the rental details, help you compare choices, and make sure you know what to
+                            expect at pickup and return.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-showroom" id="about" aria-labelledby="about-title">
+            <div class="about-content">
+                <div class="about-copy">
+                    <p class="about-eyebrow">About our showroom</p>
+                    <h2 id="about-title">A better car-rental experience starts here</h2>
+                    <p>
+                        Our showroom is more than a place to choose a car. It’s where you can explore your options,
+                        get straightforward guidance, and find a vehicle that fits your journey—whether you’re
+                        planning a weekend away, a work trip, or everyday travel.
+                    </p>
+                    <p>
+                        Since the beginning, our focus has been on making every step feel simple and dependable.
+                        Our team is here to answer your questions, explain the rental details clearly, and help you
+                        feel prepared before you set off. From choosing your car to pickup and return, we aim to make
+                        the experience welcoming, convenient, and centered on you.
+                    </p>
+                </div>
+
+                <div class="about-highlights" aria-label="Our service values">
+                    <article class="about-highlight">
+                        <span class="highlight-number">01</span>
+                        <div>
+                            <h3>Personal guidance</h3>
+                            <p>Get help choosing a car that suits your plans and preferences.</p>
+                        </div>
+                    </article>
+                    <article class="about-highlight">
+                        <span class="highlight-number">02</span>
+                        <div>
+                            <h3>Clear from the start</h3>
+                            <p>Understand your booking details with friendly, straightforward support.</p>
+                        </div>
+                    </article>
+                    <article class="about-highlight">
+                        <span class="highlight-number">03</span>
+                        <div>
+                            <h3>Here for your journey</h3>
+                            <p>We’re ready to help make pickup, travel, and return feel easy.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+        <div class="footer-content">
+            <div class="footer-intro">
+                <a class="brand footer-brand" href="#">Car<span>Rental</span></a>
+                <h2>Need a hand with your trip?</h2>
+                <p>Send us a question about our cars, bookings, or showroom. We’re happy to help.</p>
+                <p class="form-note">Submitting opens WhatsApp with your message ready. Tap Send there to deliver it.</p>
+            </div>
+
+            <form class="help-form" id="helpForm" data-whatsapp="CarRental message">
+                <div class="help-form-row">
+                    <div class="help-field">
+                        <label for="help-name">Your name</label>
+                        <input type="text" id="help-name" name="name" autocomplete="name" required>
+                    </div>
+                    <div class="help-field">
+                        <label for="help-email">Email address</label>
+                        <input type="email" id="help-email" name="email" autocomplete="email" required>
+                    </div>
+                </div>
+                <div class="help-field">
+                    <label for="help-message">How can we help?</label>
+                    <textarea id="help-message" name="message" rows="3" required></textarea>
+                </div>
+                <button class="help-submit" type="submit">Send a message</button>
+                <p class="help-status" id="helpStatus" role="status" aria-live="polite"></p>
+            </form>
+        </div>
+        <div class="footer-bottom">
+            <p>CarRental · Here to help with your next journey.</p>
+        </div>
+    </footer>
+
+    <script src="whatsapp.js"></script>
+    <script>
+        const menuToggle = document.querySelector(".menu-toggle");
+        const navLinks = document.querySelector(".nav-links");
+
+        menuToggle.addEventListener("click", function () {
+            const isOpen = navLinks.classList.toggle("open");
+            menuToggle.setAttribute("aria-expanded", isOpen);
+            menuToggle.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
+        });
+
+        navLinks.addEventListener("click", function (event) {
+            if (event.target.matches("a")) {
+                navLinks.classList.remove("open");
+                menuToggle.setAttribute("aria-expanded", "false");
+                menuToggle.setAttribute("aria-label", "Open navigation menu");
+            }
+        });
+
+    </script>
+</body>
+</html>

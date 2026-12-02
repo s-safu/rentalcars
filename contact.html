@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact CarRental with questions about cars, bookings, or your next journey. Find us in Gudalur, Nilgiris.">
+    <title>Contact Us | CarRental</title>
+    <link rel="stylesheet" href="styles.css" type="text/css">
+    <link rel="stylesheet" href="contact.css" type="text/css">
+</head>
+<body>
+    <header class="navbar">
+        <nav class="nav-container" aria-label="Main navigation">
+            <a class="brand" href="index.html">Car<span>Rental</span></a>
+
+            <button class="menu-toggle" type="button" aria-controls="navLinks" aria-expanded="false" aria-label="Open navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="cars.html">Cars</a>
+                <a href="blog.html">Blog</a>
+                <a href="about.html">About</a>
+                <a href="reviews.html">Reviews</a>
+                <a class="active" href="contact.html" aria-current="page">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contact-hero" aria-labelledby="contact-hero-title">
+            <div class="contact-hero-content">
+                <p class="hero-eyebrow">We’re here to help</p>
+                <h1 id="contact-hero-title">Let’s talk about your next journey.</h1>
+                <p class="hero-description">
+                    Have a question about choosing a car or planning a booking? Send us a message or visit us in Gudalur.
+                </p>
+                <a class="contact-hero-link" href="#message">Send us a message</a>
+            </div>
+        </section>
+
+        <section class="contact-section" aria-labelledby="contact-details-title">
+            <div class="contact-container">
+                <div class="contact-intro">
+                    <p class="about-eyebrow">Get in touch</p>
+                    <h2 id="contact-details-title">A friendly place to start planning.</h2>
+                    <p>
+                        Whether you are comparing cars, checking booking details, or getting ready for pickup,
+                        we welcome your questions. Tell us a little about what you need and our team can help you
+                        explore the next steps.
+                    </p>
+
+                    <div class="contact-location">
+                        <span class="location-mark" aria-hidden="true">⌖</span>
+                        <div>
+                            <h3>Visit our location</h3>
+                            <address>
+                                CarRental<br>
+                                Gudalur, Nilgiris<br>
+                                Tamil Nadu, India
+                            </address>
+                            <p class="location-note">Please contact us to confirm visit arrangements.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="message" data-whatsapp="CarRental contact message">
+                    <div class="contact-form-heading">
+                        <h2>Send us a message</h2>
+                        <p>Fill in the form and tell us how we can help.</p>
+                    </div>
+                    <div class="contact-form-row">
+                        <div class="contact-field">
+                            <label for="contact-name">Your name</label>
+                            <input id="contact-name" name="name" type="text" autocomplete="name" required>
+                        </div>
+                        <div class="contact-field">
+                            <label for="contact-email">Email address</label>
+                            <input id="contact-email" name="email" type="email" autocomplete="email" required>
+                        </div>
+                    </div>
+                    <div class="contact-field">
+                        <label for="contact-subject">What is your message about?</label>
+                        <select id="contact-subject" name="subject" required>
+                            <option value="" selected disabled>Choose a topic</option>
+                            <option value="car-options">Car options</option>
+                            <option value="booking">Booking details</option>
+                            <option value="pickup-return">Pickup or return</option>
+                            <option value="other">Something else</option>
+                        </select>
+                    </div>
+                    <div class="contact-field">
+                        <label for="contact-message">Your message</label>
+                        <textarea id="contact-message" name="message" rows="5" maxlength="1200" placeholder="How can we help?" required></textarea>
+                    </div>
+                    <button class="contact-submit" type="submit">Send message</button>
+                    <p class="contact-form-status" id="contactStatus" role="status" aria-live="polite"></p>
+                    <p class="contact-form-note">Submitting opens WhatsApp with your message ready. Tap Send there to deliver it.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content contact-footer-content">
+            <div class="footer-intro">
+                <a class="brand footer-brand" href="index.html">Car<span>Rental</span></a>
+                <h2>Ready when you are.</h2>
+                <p>We’re happy to help you explore your options and prepare for the road ahead.</p>
+            </div>
+            <div class="contact-footer-links">
+                <h2>Explore CarRental</h2>
+                <a href="cars.html">Browse cars</a>
+                <a href="blog.html">Read the blog</a>
+                <a href="about.html">About our company</a>
+                <a href="reviews.html">Customer reviews</a>
+                <a href="#message">Send us a message</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>CarRental · Gudalur, Nilgiris · Here to help with your next journey.</p>
+        </div>
+    </footer>
+
+    <script src="whatsapp.js"></script>
+    <script>
+        const menuToggle = document.querySelector(".menu-toggle");
+        const navLinks = document.querySelector(".nav-links");
+
+        menuToggle.addEventListener("click", function () {
+            const isOpen = navLinks.classList.toggle("open");
+            menuToggle.setAttribute("aria-expanded", isOpen);
+            menuToggle.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
+        });
+
+        navLinks.addEventListener("click", function (event) {
+            if (event.target.matches("a")) {
+                navLinks.classList.remove("open");
+                menuToggle.setAttribute("aria-expanded", "false");
+                menuToggle.setAttribute("aria-label", "Open navigation menu");
+            }
+        });
+
+    </script>
+</body>
+</html>
