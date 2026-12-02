@@ -37,10 +37,20 @@
 
                 <form class="booking-form" data-whatsapp="Car rental booking request">
                     <div class="booking-field">
+                        <label for="booking-car">Choose a car</label>
+                        <select id="booking-car" name="car" required>
+                            <option value="" selected disabled>Select a car</option>
+                            <option value="Blue City Hatchback">Blue City Hatchback</option>
+                            <option value="Sport Compact">Sport Compact</option>
+                            <option value="Hyundai i20">Hyundai i20</option>
+                            <option value="Coastal Compact">Coastal Compact</option>
+                        </select>
+                    </div>
+                    <div class="booking-field">
                         <label for="pickup-date">Pickup date</label>
                         <input type="date" id="pickup-date" name="pickup-date" required>
                     </div>
-                    <div class="booking-field">
+                    <div class="booking-field booking-time-field">
                         <label for="pickup-time">Pickup time</label>
                         <input type="time" id="pickup-time" name="pickup-time" required>
                     </div>
@@ -48,11 +58,12 @@
                         <label for="return-date">Return date</label>
                         <input type="date" id="return-date" name="return-date" required>
                     </div>
-                    <div class="booking-field">
+                    <div class="booking-field booking-time-field">
                         <label for="return-time">Return time</label>
                         <input type="time" id="return-time" name="return-time" required>
                     </div>
                     <button class="help-submit" type="submit">Request this booking</button>
+                    <p class="help-status" id="carSelectionStatus" role="status" aria-live="polite"></p>
                     <p class="help-status" role="status" aria-live="polite"></p>
                 </form>
             </div>

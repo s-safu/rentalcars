@@ -253,6 +253,16 @@
                         </article>
                     </div>
                 </section>
+
+                <section class="car-selection-panel" aria-labelledby="car-selection-title">
+                    <h2 id="car-selection-title">Send your car choice</h2>
+                    <p id="carSelectionStatus" role="status" aria-live="polite">Choose a car above to prepare your WhatsApp message.</p>
+                    <form id="carSelectionForm" data-whatsapp="Car selection inquiry">
+                        <input type="hidden" name="Selected car" id="selected-car">
+                        <button class="help-submit" type="submit" disabled>Send selected car on WhatsApp</button>
+                        <p class="help-status" role="status" aria-live="polite"></p>
+                    </form>
+                </section>
             </div>
         </section>
 

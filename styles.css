@@ -182,6 +182,10 @@ body {
     gap: 8px;
 }
 
+.booking-time-field {
+    grid-column: span 2;
+}
+
 .booking-field label {
     color: var(--text);
     font-size: 0.88rem;
@@ -198,6 +202,23 @@ body {
     background: #fff;
     color: var(--text);
     font: inherit;
+}
+
+.booking-field select {
+    width: 100%;
+    min-width: 0;
+    height: 46px;
+    padding: 0 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: #fff;
+    color: var(--text);
+    font: inherit;
+}
+
+.booking-field select:focus {
+    border-color: var(--primary);
+    outline: 3px solid rgba(37, 99, 235, 0.18);
 }
 
 .booking-field input:focus {
@@ -578,6 +599,39 @@ body {
     background: #1d4ed8;
 }
 
+.help-submit:disabled {
+    background: #94a3b8;
+    cursor: not-allowed;
+}
+
+.car-select-button {
+    width: 100%;
+    min-height: 42px;
+    margin-top: 12px;
+    padding: 0 14px;
+    border: 1px solid #bfdbfe;
+    border-radius: 8px;
+    background: #eff6ff;
+    color: #1d4ed8;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 180ms ease, color 180ms ease, border-color 180ms ease;
+}
+
+.car-select-button:hover,
+.car-select-button[aria-pressed="true"] {
+    border-color: var(--primary);
+    background: var(--primary);
+    color: #fff;
+}
+
+.car-select-button:focus-visible,
+.help-submit:focus-visible {
+    outline: 3px solid rgba(37, 99, 235, 0.35);
+    outline-offset: 2px;
+}
+
 .help-status {
     margin: 12px 0 0;
     color: #fde68a;
@@ -667,6 +721,10 @@ body {
         padding: 18px;
     }
 
+    .booking-time-field {
+        grid-column: auto;
+    }
+
     .about-showroom {
         padding: 56px 20px;
     }
@@ -723,6 +781,10 @@ body {
     .about-highlight,
     .booking-form,
     .help-form {
+        transition: none;
+    }
+
+    .car-select-button {
         transition: none;
     }
 
